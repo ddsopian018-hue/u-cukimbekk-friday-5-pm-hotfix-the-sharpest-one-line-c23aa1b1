@@ -7,7 +7,7 @@ import { join } from "node:path";
    went out as the week ended, and the rollback landed one minute later.
    "killed" beats "broke": one harder verb, no extra words, and a tired
    engineer at 5 PM knows at a glance what died and that it is fixed. */
-const LINE = "fix: Friday deploy killed checkout; rolled back at 5:01";
+const LINE = "fix: Friday 5 PM deploy killed checkout; rolled back at 5:01";
 
 if (LINE.length < 1 || LINE.length > 100) {
   throw new Error(`line must be 1-100 chars, got ${LINE.length}`);
